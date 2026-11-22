@@ -1,0 +1,13 @@
+icp_odometry:
+  ros__parameters:
+    frame_id: chassis
+    odom_frame_id: odom
+    initial_pose: "-2.0 0.5 0 0 0 0"
+    publish_tf: false
+    wait_for_transform: 0.5
+    qos: 2
+    use_sim_time: true
+    Icp/PointToPlane: "false"
+    Reg/Force3DoF: "true"
+    Icp/VoxelSize: "0.05"
+    Icp/MaxCorrespondenceDistance: "0.3"
