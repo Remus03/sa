@@ -11,7 +11,7 @@ from launch_ros.actions import Node
 def generate_launch_description():
     pkg_gazebo_ros = get_package_share_directory('gazebo_ros')
 
-    sdf_path = '/home/remus/sa_ws/src/sa/lab1/sa_car/model.sdf'
+    sdf_path = '<path/to/your/sdf/file.sdf>'
     x_pose = LaunchConfiguration('x_pose', default='-2.0')
     y_pose = LaunchConfiguration('y_pose', default='0.5')
 

@@ -2,6 +2,8 @@
 
 ## 1. Porniti mediul Gazebo
 
+Inainte de a rula launch-ul, schimbati calea catre fisierul sdf al masinii in py.
+
 ```bash
     colcon build --symlink-install --packages-select lab7
     ros2 launch lab7 lab7_launch.py
