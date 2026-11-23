@@ -15,10 +15,13 @@ Puncajul complet de 3p este acordat pentru o implementare de la 0. Implementarea
 ## Useful
 
 ### Bayes
+https://www.youtube.com/watch?v=HZGCoVF3YvM
 
 ### Kalman
+https://www.mathworks.com/videos/understanding-kalman-filters-part-1-why-use-kalman-filters--1485813028675.html
 
 ### ICP
-https://nbviewer.org/github/niosus/notebooks/blob/master/icp.ipynb
+https://github.com/niosus/notebooks/blob/master/icp.ipynb
 
 ### Particle Filter
+https://www.mathworks.com/videos/autonomous-navigation-part-2-understanding-the-particle-filter-1594903924427.html
