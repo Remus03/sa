@@ -36,4 +36,4 @@ O alta metoda, mai rapida ca timp de executie pentru a obtine odometrie de la li
 # Setup Lidar fizic
 
 Lidarul folosit este https://www.slamtec.com/en/lidar/a1.
-Pentru a colecta date de la A1, driverul lui trebuie clonat si build-uit ca pachet ROS: https://github.com/slamtec/rplidar_ros
+Pentru a colecta date de la A1, driverul lui trebuie clonat (barnchul ros2) si build-uit ca pachet ROS: https://github.com/slamtec/rplidar_ros
