@@ -25,3 +25,7 @@ https://github.com/niosus/notebooks/blob/master/icp.ipynb
 
 ### Particle Filter
 https://www.mathworks.com/videos/autonomous-navigation-part-2-understanding-the-particle-filter-1594903924427.html
+
+### SLAM
+https://www.youtube.com/watch?v=saVZtgPyyJQ&t=110s
+https://www.youtube.com/watch?v=NceA7iPZUW0
